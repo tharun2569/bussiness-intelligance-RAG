@@ -1,0 +1,15 @@
+
+topic,content
+Business Overview,Our company is a small retail business selling electronics and computer accessories.
+Products,We sell laptops mobiles headphones keyboards monitors mice and printers.
+Sales Policy,All sales transactions must be recorded with order ID product quantity unit price and region.
+Inventory Policy,Products must be reordered when available stock is less than or equal to the reorder level.
+Laptop Information,Laptops belong to the Electronics category and are supplied by Tech Suppliers.
+Mobile Information,Mobiles belong to the Electronics category and are supplied by Mobile Distributors.
+Headphones Information,Headphones belong to the Accessories category and are supplied by Audio Suppliers.
+Keyboard Information,Keyboards belong to the Accessories category and are supplied by Computer Supplies.
+Monitor Information,Monitors belong to the Electronics category and are supplied by Display Distributors.
+Mouse Information,Mice belong to the Accessories category and are supplied by Computer Supplies.
+Printer Information,Printers belong to the Electronics category and are supplied by Office Suppliers.
+Return Policy,Customers can request returns within 7 days of purchase if the product is unused and has its original packaging.
+Delivery Policy,Standard delivery takes 3 to 5 business days.

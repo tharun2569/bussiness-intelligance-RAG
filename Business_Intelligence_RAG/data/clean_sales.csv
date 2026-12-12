@@ -1,0 +1,11 @@
+order_id,product,category,quantity,unit_price,region
+101,Laptop,Electronics,2,50000,Hyderabad
+102,Mobile,Electronics,5,20000,Vijayawada
+103,Headphones,Accessories,10,1500,Hyderabad
+104,Keyboard,Accessories,8,1000,Guntur
+105,Monitor,Electronics,3,12000,Vijayawada
+106,Mouse,Accessories,15,500,Guntur
+107,Laptop,Electronics,1,50000,Hyderabad
+108,Mobile,Electronics,3,20000,Guntur
+109,Monitor,Electronics,2,12000,Hyderabad
+110,Headphones,Accessories,6,1500,Vijayawada

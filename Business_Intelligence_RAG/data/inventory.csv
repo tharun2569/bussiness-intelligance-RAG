@@ -1,0 +1,9 @@
+
+product,category,stock_quantity,reorder_level,supplier
+Laptop,Electronics,5,10,Tech Suppliers
+Mobile,Electronics,25,10,Mobile Distributors
+Headphones,Accessories,3,8,Audio Suppliers
+Keyboard,Accessories,15,5,Computer Supplies
+Monitor,Electronics,4,6,Display Distributors
+Mouse,Accessories,30,10,Computer Supplies
+Printer,Electronics,0,5,Office Suppliers
